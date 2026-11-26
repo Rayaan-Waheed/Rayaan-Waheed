@@ -17,7 +17,7 @@ Projects:
 
 - Top-Down Zombie Shooter: Wave-based shooter game developed on Code.org.
 - Chat Application: Experimental messaging application developed within the limitations of Code.org.
-- Python Applications: Interactive projects including a Hangman-style game and an escape-room application.
+- Python Applications: Interactive projects including Hangman-style, snake, and escape-room applications.
 - Robotics Projects: FTC robotics projects involving programming, electronics, mechanical design, and 3D-printed components.
 
 Current Focus:
